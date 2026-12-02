@@ -3,3 +3,6 @@
 .vscode
 .agents
 skills-lock.json
+__pycache__/
+*.py[cod]
+lab8/*.db
