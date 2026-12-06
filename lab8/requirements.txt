@@ -1,8 +1,10 @@
 fastapi>=0.115,<1
 uvicorn>=0.30,<1
-langchain>=1,<2
+langgraph>=1,<2
+langchain-core>=1,<2
 langchain-groq>=1,<2
 python-dotenv>=1,<2
+pydantic>=2,<3
 SQLAlchemy>=2,<3
 httpx>=0.27,<1
 pytest>=8,<9
